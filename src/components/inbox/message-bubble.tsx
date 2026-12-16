@@ -143,14 +143,19 @@ function StatusIcon({
   title?: string | null;
 }) {
   switch (status) {
-    case "sending":
-      return <Clock className="h-3 w-3 text-muted-foreground" />;
-    case "sent":
-      return <Check className="h-3 w-3 text-muted-foreground" />;
-    case "delivered":
-      return <CheckCheck className="h-3 w-3 text-muted-foreground" />;
-    case "read":
-      return <CheckCheck className="h-3 w-3 text-blue-400" />;
+     case "sending":
+   return <Clock className="h-3 w-3 text-primary-foreground/70" />;
+ case "sent":
+   return <Check className="h-3 w-3 text-primary-foreground/80" />;
+ case "delivered":
+   return <CheckCheck className="h-3 w-3 text-primary-foreground/80" />;
+ case "read":
+   return (
+     <span className="inline-flex items-center rounded-full bg-white px-1 py-0.5 text-sky-600 shadow-xs">
+       <CheckCheck className="h-3 w-3 stroke-[2.75]" />
+     </span>
+   );
+
     case "failed":
       return (
         <span className="inline-flex" title={title ?? undefined}>
