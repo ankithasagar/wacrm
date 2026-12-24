@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.vercel.wacrm_neon_mu.twa",
+        "sha256_cert_fingerprints": ["D9:B9:64:42:76:6C:A4:FF:FF:A9:19:C6:82:81:53:20:6D:31:5E:DE:99:05:3B:77:36:9F:0A:BF:CB:F3:BF:BE"]
+      }
+    }]
